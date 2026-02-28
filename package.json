@@ -16,7 +16,7 @@
     "@uiw/codemirror-theme-aura": "^4.19.9",
     "@uiw/react-codemirror": "^4.19.9",
     "aos": "^2.3.4",
-    "axios": "^1.4.0",
+    "axios": "^1.13.5",
     "codemirror": "^5.65.19",
     "framer-motion": "^12.4.3",
     "gsap": "^3.11.5",
